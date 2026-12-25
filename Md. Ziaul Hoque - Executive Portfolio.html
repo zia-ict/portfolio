@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Ziaul Hoque — Sr. Manager, Projects & Resources | Delivery Leader</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070D19',
+              900: '#0B1324',
+              800: '#131F37',
+              700: '#1E2F4F',
+            },
+            accent: {
+              500: '#2563EB',
+              600: '#1D4ED8',
+              400: '#60A5FA',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Subtle scrollbar & smooth transitions */
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+    /* Custom focus ring & card lift */
+    .card-lift {
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-navy-950 dark:text-slate-100 antialiased selection:bg-accent-500 selection:text-white transition-colors duration-200">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-navy-950/85 border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#top" class="font-display font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white flex items-center gap-2.5 shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-slate-900 dark:bg-accent-500 text-white flex items-center justify-center text-xs font-extrabold tracking-wider">ZH</span>
+        <span>Md. Ziaul Hoque</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#capabilities" class="hover:text-slate-900 dark:hover:text-white transition-colors">Capabilities</a>
+        <a href="#case-studies" class="hover:text-slate-900 dark:hover:text-white transition-colors">Case Studies</a>
+        <a href="#experience" class="hover:text-slate-900 dark:hover:text-white transition-colors">Experience</a>
+        <a href="#skills" class="hover:text-slate-900 dark:hover:text-white transition-colors">Skills</a>
+        <a href="#contact" class="hover:text-slate-900 dark:hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right Actions: Theme Toggle + LinkedIn CTA + Mobile Menu -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Dark/Light Mode Toggle -->
+        <button id="themeToggle" type="button" aria-label="Toggle dark mode"
+          class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg id="iconSun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg id="iconMoon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- LinkedIn CTA Button -->
+        <a href="https://www.linkedin.com/in/ziaict" target="_blank" rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-900 dark:bg-accent-500 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 dark:hover:bg-accent-600 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu"
+          class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 px-4 py-3 space-y-1">
+      <a href="#capabilities" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Capabilities</a>
+      <a href="#case-studies" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Case Studies</a>
+      <a href="#experience" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Experience</a>
+      <a href="#skills" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Skills &amp; Education</a>
+      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Contact</a>
+      <a href="https://www.linkedin.com/in/ziaict" target="_blank" rel="noopener noreferrer"
+        class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-accent-600 dark:text-accent-400 hover:bg-slate-100 dark:hover:bg-navy-800">
+        Connect on LinkedIn &rarr;
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-navy-900">
+      <!-- Subtle grid background pattern -->
+      <div class="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] dark:bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:24px_24px] opacity-40 pointer-events-none"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 sm:pt-20 sm:pb-20">
+        <div class="max-w-3xl">
+          <!-- Status Badge -->
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-navy-800/80 text-xs font-medium text-slate-600 dark:text-slate-300 mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Mobile &bull; Web &bull; AR/VR &bull; Digital Products &mdash; Dhaka, Bangladesh
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
+            Md. Ziaul Hoque
+          </h1>
+          <p class="mt-3 text-lg sm:text-xl font-semibold text-accent-600 dark:text-accent-400">
+            Sr. Manager, Projects and Resources &nbsp;|&nbsp; Software Development &amp; Delivery Leader
+          </p>
+
+          <p class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+            Results-driven Technical &amp; Project Management Leader with <strong class="font-semibold text-slate-900 dark:text-white">11+ years</strong> of software engineering experience, including <strong class="font-semibold text-slate-900 dark:text-white">5+ years</strong> managing cross-functional delivery across Mobile (Android/iOS), Web, AR/VR, and UI/UX teams. Proven record of governing end-to-end digital product lifecycles, optimizing resource allocation across <strong class="font-semibold text-slate-900 dark:text-white">18+ engineers and designers</strong>, and maintaining <strong class="font-semibold text-slate-900 dark:text-white">&gt;85%</strong> on-time delivery success rates across retail, HRMS, and communication domains.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="#case-studies"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-900 dark:bg-accent-500 text-white text-sm font-semibold hover:bg-slate-800 dark:hover:bg-accent-600 shadow-sm transition-colors">
+              View Case Studies
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </a>
+            <a href="#contact"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-800 text-slate-800 dark:text-slate-100 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-navy-700 transition-colors">
+              Get in Touch
+            </a>
+            <a href="https://www.linkedin.com/in/ziaict" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-800 text-slate-700 dark:text-slate-200 text-sm font-semibold hover:border-accent-500 hover:text-accent-600 dark:hover:text-accent-400 transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn Profile
+            </a>
+          </div>
+        </div>
+
+        <!-- Impact Metrics Strip -->
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-950/70 p-5">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">11+ Yrs</div>
+            <div class="mt-1 text-sm font-semibold text-slate-700 dark:text-slate-200">Engineering Experience</div>
+            <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">5+ years in Project Leadership</div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-950/70 p-5">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">18+</div>
+            <div class="mt-1 text-sm font-semibold text-slate-700 dark:text-slate-200">Team Members Led</div>
+            <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">5 Mobile, 6 Web, 4 AR/VR, 3 UI/UX</div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-950/70 p-5">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400">&gt;85%</div>
+            <div class="mt-1 text-sm font-semibold text-slate-700 dark:text-slate-200">Delivery Success Rate</div>
+            <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Consistent on-time execution</div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-950/70 p-5">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">2–3 / mo</div>
+            <div class="mt-1 text-sm font-semibold text-slate-700 dark:text-slate-200">Feature Releases</div>
+            <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Low regression &amp; high QA discipline</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Delivery Capabilities -->
+    <section id="capabilities" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <p class="text-xs font-bold uppercase tracking-widest text-accent-600 dark:text-accent-400">Core Strengths</p>
+        <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+          Leadership &amp; Delivery Capabilities
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          Bridging engineering architecture, resource planning, and executive stakeholder expectations to ship reliable digital products at scale.
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Card 1 -->
+        <div class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-100 dark:border-blue-900 flex items-center justify-center text-accent-600 dark:text-accent-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Agile &amp; Release Governance</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Sprint planning, risk mitigation, QA standards, and predictable Google Play Store, Apple App Store, and Web release cycles with minimal regression defects.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-100 dark:border-blue-900 flex items-center justify-center text-accent-600 dark:text-accent-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Cross-Platform Product Delivery</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            End-to-end oversight of Android, iOS, Flutter, Web front-end, and AR/VR spatial applications from requirement discovery and UI/UX through launch.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-100 dark:border-blue-900 flex items-center justify-center text-accent-600 dark:text-accent-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Team &amp; Resource Leadership</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Mentoring 18+ engineers, architects, and UI/UX designers across multi-unit enterprise initiatives while optimizing capacity, velocity, and accountability.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-100 dark:border-blue-900 flex items-center justify-center text-accent-600 dark:text-accent-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Enterprise Domain Fluency</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Luxury e-commerce &amp; retail, HRMS/payroll suites, embedded Android system apps, and VoIP/PBX &amp; satellite-backed encrypted communications.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Case Studies -->
+    <section id="case-studies" class="py-16 sm:py-20 bg-white dark:bg-navy-900 border-y border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-accent-600 dark:text-accent-400">Selected Work</p>
+            <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Featured Case Studies
+            </h2>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div id="filterTabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
+            <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-900 text-white dark:bg-accent-500 transition-colors">All</button>
+            <button data-filter="mobile" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">Mobile</button>
+            <button data-filter="web" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">Web &amp; UI/UX</button>
+            <button data-filter="arvr" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">AR/VR &amp; 3D</button>
+            <button data-filter="earlier" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">Earlier Engineering</button>
+          </div>
+        </div>
+
+        <!-- Subtle NDA Notice -->
+        <div class="mt-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-navy-950/60 px-4 py-3 flex items-start gap-3 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+          <svg class="w-4 h-4 text-slate-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+          </svg>
+          <span>Due to company confidentiality policies, specific details of ongoing enterprise-level projects are omitted. Below are publicly visible platforms and anonymized delivery summaries.</span>
+        </div>
+
+        <!-- Projects Grid -->
+        <div id="projectsGrid" class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+          <!-- 1. ILLIYEEN -->
+          <article data-tags="mobile web" class="project-card card-lift flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-navy-950/60 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/70 text-accent-600 dark:text-accent-400 text-[11px] font-semibold">Mobile &bull; Web &amp; UI/UX</span>
+                <span class="text-[11px] font-medium text-emerald-600 dark:text-emerald-400">Live Flagship</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">ILLIYEEN (App &amp; Web V2)</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Luxury retail &amp; global e-commerce platform spanning apparel, fragrance, accessories, and furniture. Multi-gateway checkout, loyalty/gift-card flows.
+              </p>
+              <dl class="mt-4 pt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-1.5 text-xs">
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Role:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Directed delivery, UI/UX oversight &amp; front-end execution</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Scope:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Android, iOS &amp; Web storefront ecosystem</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Outcome:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Multi-gateway checkout &amp; global retail readiness</dd></div>
+              </dl>
+            </div>
+            <div class="mt-5">
+              <a href="https://ilyn.global/" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-xs font-semibold text-accent-600 dark:text-accent-400 hover:underline">
+                Visit ilyn.global
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. SmartOffice (HRMS) -->
+          <article data-tags="mobile" class="project-card card-lift flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-navy-950/60 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/70 text-accent-600 dark:text-accent-400 text-[11px] font-semibold">Mobile</span>
+                <span class="text-[11px] font-medium text-emerald-600 dark:text-emerald-400">Enterprise Live</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">SmartOffice (HRMS)</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Complete enterprise HR and payroll suite (attendance, leave management, digital workforce tools) used by Pathao, Naturo, and others.
+              </p>
+              <dl class="mt-4 pt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-1.5 text-xs">
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Role:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Supervised mobile product delivery &amp; releases</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Scope:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Android &amp; iOS workforce utility apps</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Outcome:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Adopted by high-growth enterprise teams</dd></div>
+              </dl>
+            </div>
+            <div class="mt-5 text-[11px] font-medium text-slate-400 dark:text-slate-500">Google Play &amp; Apple App Store</div>
+          </article>
+
+          <!-- 3. INTELLI Digital -->
+          <article data-tags="web" class="project-card card-lift flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-navy-950/60 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/70 text-accent-600 dark:text-accent-400 text-[11px] font-semibold">Web &amp; UI/UX</span>
+                <span class="text-[11px] font-medium text-emerald-600 dark:text-emerald-400">Live Platform</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">INTELLI Digital Website</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                International software and AR/VR agency web platform featuring interactive service hubs, 3D/AR/VR portfolios, and client lead-generation funnels.
+              </p>
+              <dl class="mt-4 pt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-1.5 text-xs">
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Role:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Directed UI/UX architecture &amp; web development</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Scope:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Agency portal, 3D/AR/VR showcases, funnels</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Outcome:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Elevated global B2B brand positioning</dd></div>
+              </dl>
+            </div>
+            <div class="mt-5">
+              <a href="https://intellidigital.com/" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-xs font-semibold text-accent-600 dark:text-accent-400 hover:underline">
+                Visit intellidigital.com
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Islamic Daily Utility Suite -->
+          <article data-tags="mobile" class="project-card card-lift flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-navy-950/60 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/70 text-accent-600 dark:text-accent-400 text-[11px] font-semibold">Mobile Suite</span>
+                <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400">7 Apps</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Islamic Daily Utility Suite</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Grouped suite of 7 faith-based daily utility &amp; study apps on Android &amp; iOS: Waqt Al Salaah, Memorize Al-Quran, Understanding Quran, Quran-Recitation, Daily Hadith Explorer, Daily Dua, and Prayer Alarms.
+              </p>
+              <dl class="mt-4 pt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-1.5 text-xs">
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Role:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Requirement analysis, specification &amp; UI/UX oversight</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Scope:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Cross-platform Android &amp; iOS study suite</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Outcome:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Ad-free alerts, audio study &amp; custom search</dd></div>
+              </dl>
+            </div>
+            <div class="mt-5 text-[11px] font-medium text-slate-400 dark:text-slate-500">Android &amp; iOS Ecosystem</div>
+          </article>
+
+          <!-- 5. Cross-Platform AR Spatial Visualizer -->
+          
+
+          <!-- 6. Standalone VR Walkthrough -->
+          
+
+          <!-- 7. WebGL 3D Asset Marketplace -->
+          
+          <!-- 8. AeroTxt -->
+          <article data-tags="earlier" class="project-card card-lift flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-navy-950/60 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-[11px] font-semibold">Earlier Engineering</span>
+                <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400">US-BD JV</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">AeroTxt (Android + iOS)</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                End-to-end encrypted messaging, VoIP dialer, audio/video calling, and email over internet or Iridium Satellite gateway via SAP-212 device (Clarus Aero-LLC, USA).
+              </p>
+              <dl class="mt-4 pt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-1.5 text-xs">
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Role:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Senior Software Engineer (Mobile &amp; VoIP)</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Scope:</dt> <dd class="inline text-slate-600 dark:text-slate-400">SIP/PBX integration &amp; in-flight testing</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Outcome:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Airborne communication in airplane mode</dd></div>
+              </dl>
+            </div>
+            <div class="mt-5 text-[11px] font-medium text-slate-400 dark:text-slate-500">Iridium Satellite &bull; VoIP/PBX &bull; E2EE</div>
+          </article>
+
+          <!-- 9. Regent Screens & Symphony Embedded Apps -->
+          <article data-tags="earlier" class="project-card card-lift flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-navy-950/60 p-6 hover:border-slate-300 dark:hover:border-slate-700">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-[11px] font-semibold">Earlier Engineering</span>
+                <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Systems &amp; Media</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Regent Screens &amp; Symphony Embedded Apps</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                In-flight entertainment (Regent Airways) plus embedded Android system apps for Symphony devices (Warranty Activation, Xoshplay, Xosh Launcher) and the 35-country Newsello suite.
+              </p>
+              <dl class="mt-4 pt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-1.5 text-xs">
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Role:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Team Lead / Software Engineer</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Scope:</dt> <dd class="inline text-slate-600 dark:text-slate-400">OEM system apps, launchers &amp; 35 news apps</dd></div>
+                <div><dt class="inline font-semibold text-slate-900 dark:text-slate-100">Outcome:</dt> <dd class="inline text-slate-600 dark:text-slate-400">Pre-installed on commercial Symphony handsets</dd></div>
+              </dl>
+            </div>
+            <div class="mt-5 text-[11px] font-medium text-slate-400 dark:text-slate-500">Android System &bull; iOS &bull; DRM Streaming</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Experience Timeline -->
+    <section id="experience" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <p class="text-xs font-bold uppercase tracking-widest text-accent-600 dark:text-accent-400">Career Track</p>
+        <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+          Experience Timeline
+        </h2>
+      </div>
+
+      <div class="mt-10 relative border-l border-slate-200 dark:border-slate-800 ml-3 sm:ml-4 space-y-8">
+
+        <!-- Role 1 -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-accent-600 dark:bg-accent-400 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">BYSL Global Technology Group</h3>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-50 dark:bg-blue-950/70 text-accent-600 dark:text-accent-400 w-fit">Nov 2021 – Present</span>
+            </div>
+            <div class="mt-2 space-y-1 text-sm font-medium text-slate-700 dark:text-slate-200">
+              <p>Sr. Manager, Projects and Resources <span class="text-slate-400 dark:text-slate-500 font-normal">&bull; Jan 2024 – Present</span></p>
+              <p>Manager, Projects and Resources <span class="text-slate-400 dark:text-slate-500 font-normal">&bull; Nov 2021 – Dec 2023</span></p>
+            </div>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Leading 18+ professionals across Mobile, Web, AR/VR, and UI/UX teams. Overseeing 10+ mobile apps, 2 major web platforms, 2 AR projects, 2 VR projects, and a 3D Asset Studio with &gt;85% delivery success rate and 2–3 monthly releases.
+            </p>
+          </div>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-slate-300 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Momagic BD Limited (Edison Group)</h3>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-600 dark:text-slate-300 w-fit">Nov 2019 – Oct 2021</span>
+            </div>
+            <p class="mt-2 text-sm font-medium text-slate-700 dark:text-slate-200">Assistant Manager, Team Lead – Android Apps</p>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Planned and delivered embedded Android system applications (Warranty Activation, Xoshplay, Xosh Launcher) with full design flows and API integration for Symphony smartphones.
+            </p>
+          </div>
+        </div>
+
+        <!-- Role 3 -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-slate-300 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Technology &amp; Business Solutions Ltd &amp; Clarus Aero-LLC (US-BD JV)</h3>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-600 dark:text-slate-300 w-fit">Dec 2016 – Nov 2019</span>
+            </div>
+            <div class="mt-2 space-y-1 text-sm font-medium text-slate-700 dark:text-slate-200">
+              <p>Senior Software Engineer <span class="text-slate-400 dark:text-slate-500 font-normal">&bull; Apr 2018 – Nov 2019</span></p>
+              <p>Software Engineer – Android &amp; iOS <span class="text-slate-400 dark:text-slate-500 font-normal">&bull; Dec 2016 – Mar 2018</span></p>
+            </div>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Developed AeroTxt and Regent Screens, integrating VoIP/PBX systems (SIP, 3CX, FreePBX/Asterisk) and supporting real-world in-flight satellite communication testing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Role 4 -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full bg-slate-300 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Technobd</h3>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-600 dark:text-slate-300 w-fit">Aug 2015 – Dec 2016</span>
+            </div>
+            <p class="mt-2 text-sm font-medium text-slate-700 dark:text-slate-200">Jr. Apps Developer, Android</p>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Developed Android applications, reusable libraries, and REST APIs including the 35-country Newsello suite and Bangladeshi Prize Bond Checker.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Skills, Certifications & Education (3-column grid) -->
+    <section id="skills" class="py-16 sm:py-20 bg-white dark:bg-navy-900 border-y border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-widest text-accent-600 dark:text-accent-400">Credentials &amp; Stack</p>
+          <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+            Skills, Certifications &amp; Education
+          </h2>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Technical Stack -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-navy-950/60 p-6">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-accent-500"></span>
+              Technical Stack
+            </h3>
+            <div class="mt-4 space-y-4 text-sm">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Languages</p>
+                <p class="mt-1 text-slate-700 dark:text-slate-200">Java, Kotlin, Swift, C, Dart/Flutter</p>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Mobile &amp; Platform</p>
+                <p class="mt-1 text-slate-700 dark:text-slate-200">Android, iOS, RxAndroid, SignalR, DRM Streaming</p>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">VoIP &amp; Comms</p>
+                <p class="mt-1 text-slate-700 dark:text-slate-200">Native SIP SDK, PortSIP SDK, 3CX PBX, FreePBX/Asterisk</p>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Tools &amp; Delivery</p>
+                <p class="mt-1 text-slate-700 dark:text-slate-200">JIRA, ClickUp, Git, SVN, Android Studio, Xcode</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications & Training -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-navy-950/60 p-6">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Certifications &amp; Training
+            </h3>
+            <ul class="mt-4 space-y-4 text-sm">
+              <li class="border-b border-slate-200/70 dark:border-slate-800 pb-3">
+                <p class="font-semibold text-slate-900 dark:text-white">PMP Training</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Completed — exam preparation in progress</p>
+              </li>
+              <li class="border-b border-slate-200/70 dark:border-slate-800 pb-3">
+                <p class="font-semibold text-slate-900 dark:text-white">Certified Ethical Hacker (CEH v10)</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">EC-Council</p>
+              </li>
+              <li>
+                <p class="font-semibold text-slate-900 dark:text-white">Java J2EE</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">DevNet-IT</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Education -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-navy-950/60 p-6">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-slate-500"></span>
+              Education
+            </h3>
+            <ul class="mt-4 space-y-4 text-sm">
+              <li class="border-b border-slate-200/70 dark:border-slate-800 pb-3">
+                <p class="font-semibold text-slate-900 dark:text-white">M.Sc (Engg.) in ICT</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Appeared &bull; Mawlana Bhashani Science and Technology University (MBSTU)</p>
+              </li>
+              <li>
+                <p class="font-semibold text-slate-900 dark:text-white">B.Sc (Engg.) in ICT</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">2014 &bull; Mawlana Bhashani Science and Technology University (MBSTU)</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-8 sm:p-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6">
+            <p class="text-xs font-bold uppercase tracking-widest text-accent-600 dark:text-accent-400">Contact</p>
+            <h2 class="mt-2 font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Let’s connect regarding leadership &amp; delivery opportunities.
+            </h2>
+            <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Available for executive conversations with CTOs, founders, and hiring leaders in Dhaka or remote/hybrid global environments.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Email Card with Copy Button -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-navy-950/60 p-4 sm:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Email</p>
+                <a href="mailto:zia.mbstu@gmail.com" class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-accent-600 dark:hover:text-accent-400 break-all">
+                  zia.mbstu@gmail.com
+                </a>
+              </div>
+              <button id="copyEmailBtn" type="button"
+                class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-700 transition-colors shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                </svg>
+                <span id="copyBtnText">Copy Email</span>
+              </button>
+            </div>
+
+            <!-- Phone -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-navy-950/60 p-4">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Phone</p>
+              <a href="tel:+8801521103855" class="mt-1 block text-sm font-semibold text-slate-900 dark:text-white hover:text-accent-600 dark:hover:text-accent-400">
+                +8801521103855
+              </a>
+            </div>
+
+            <!-- Location -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-navy-950/60 p-4">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Location</p>
+              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white">Dhaka, Bangladesh</p>
+            </div>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/ziaict" target="_blank" rel="noopener noreferrer"
+              class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900 dark:bg-accent-500 p-4 sm:col-span-2 flex items-center justify-between text-white hover:bg-slate-800 dark:hover:bg-accent-600 transition-colors">
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-300 dark:text-blue-100">LinkedIn</p>
+                <p class="text-sm font-semibold">linkedin.com/in/ziaict</p>
+              </div>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+      <p>&copy; 2026 Md. Ziaul Hoque. All rights reserved.</p>
+      <p>Sr. Manager, Projects and Resources &bull; Dhaka, Bangladesh</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Dark / Light Mode Toggle (persists in localStorage, respects system preference)
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('zia_portfolio_theme');
+
+    if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      htmlEl.classList.add('dark');
+    } else {
+      htmlEl.classList.remove('dark');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = htmlEl.classList.toggle('dark');
+      localStorage.setItem('zia_portfolio_theme', isDark ? 'dark' : 'light');
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Interactive Case Study Category Filters
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        // Update active tab styles
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-slate-900', 'text-white', 'dark:bg-accent-500');
+          b.classList.add('border', 'border-slate-200', 'dark:border-slate-700', 'text-slate-600', 'dark:text-slate-300');
+        });
+        btn.classList.add('bg-slate-900', 'text-white', 'dark:bg-accent-500');
+        btn.classList.remove('border', 'border-slate-200', 'dark:border-slate-700', 'text-slate-600', 'dark:text-slate-300');
+
+        // Filter cards
+        projectCards.forEach((card) => {
+          const tags = (card.getAttribute('data-tags') || '').split(' ');
+          if (filter === 'all' || tags.includes(filter)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Copy Email to Clipboard (iFrame-safe fallback using execCommand)
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const copyBtnText = document.getElementById('copyBtnText');
+
+    copyEmailBtn.addEventListener('click', () => {
+      const email = 'zia.mbstu@gmail.com';
+      const tempInput = document.createElement('textarea');
+      tempInput.value = email;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'absolute';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+
+      try {
+        document.execCommand('copy');
+        copyBtnText.textContent = 'Copied!';
+        copyEmailBtn.classList.add('border-emerald-500', 'text-emerald-600', 'dark:text-emerald-400');
+        setTimeout(() => {
+          copyBtnText.textContent = 'Copy Email';
+          copyEmailBtn.classList.remove('border-emerald-500', 'text-emerald-600', 'dark:text-emerald-400');
+        }, 2000);
+      } catch (err) {
+        copyBtnText.textContent = 'zia.mbstu@gmail.com';
+      } finally {
+        document.body.removeChild(tempInput);
+      }
+    });
+  </script>
+</body>
+</html>
